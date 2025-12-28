@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>WR إشارات</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+button {
+  padding: 15px;
+  font-size: 18px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+}
+.buy { background: green; color: white; }
+.sell { background: red; color: white; }
+</style>
+</head>
+<body>
+
+<h1>📊 WR إشارات</h1>
+<p>إشارات تجريبية – دارجة مغربية</p>
+
+<button class="buy" onclick="speak('شراء دابا، رد بالك من المخاطرة')">🟢 شراء</button>
+<button class="sell" onclick="speak('بيع دابا، السوق متقلب')">🔴 بيع</button>
+
+<script>
+function speak(text){
+  let msg = new SpeechSynthesisUtterance(text);
+  msg.lang = 'ar-MA';
+  speechSynthesis.speak(msg);
+}
+</script>
+
+</body>
+</html>
